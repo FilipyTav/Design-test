@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-        <link rel="stylesheet" href="../styles/styles.css" />
+        <link rel="stylesheet" href="../styles/output.css" />
         <title>Ecommerce</title>
     </head>
 
@@ -14,24 +14,20 @@
             <div
                 class="container mx-auto flex justify-between items-center px-6 py-4"
             >
-                <a
-                    href="index.html"
-                    class="text-2xl font-extrabold text-cyan-400"
+                <a href="index.html" class="text-2xl font-extrabold text-main1"
                     >SofTech</a
                 >
                 <nav class="space-x-6 hidden md:flex">
-                    <a href="index.html" class="hover: text-cyan-400">Home</a>
-                    <a href="products.html" class="hover:text-cyan-400"
+                    <a href="index.html" class="hover:text-main1">Home</a>
+                    <a href="products.html" class="hover:text-main1"
                         >Products</a
                     >
-                    <a href="contact.html" class="hover:text-cyan-400"
-                        >Contact</a
-                    >
+                    <a href="contact.html" class="hover:text-main1">Contact</a>
                     <a href="cart.html" class="relative">
                         <!-- cart.svg -->
                         <!-- BUG: using the public/assets/images/cart.svg does not work, for some reason -->
                         <svg
-                            class="w-6 h-6 text-gray-300 hover:text-cyan-400 transition"
+                            class="w-6 h-6 text-gray-300 hover:text-main1 transition"
                             fill="none"
                             stroke="currentColor"
                             viewBox="0 0 24 24"
@@ -54,8 +50,27 @@
             </div>
         </header>
 
+        <!-- Hero -->
+        <!-- Image by: https://unsplash.com/photos/a-lake-surrounded-by-mountains-and-trees-under-a-blue-sky-jV8916l2k0I -->
         <section
-            class="relative text-center py-32 bg-url[] bg-cover bg-center"
-        ></section>
+            class="relative text-center py-32 bg-[url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80')] bg-cover bg-center"
+        >
+            <div class="absolute inset-0 bg-black/70"></div>
+            <div class="relative z-10 container mx-auto px-6">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-main1">
+                    Step
+                </h1>
+
+                <p class="mt-6 text-lg md:text-2xl text-gray-300">
+                    Futuristic tech
+                </p>
+
+                <a
+                    href="products.html"
+                    class="mt-8 inline-block bg-main1 text-black font-bold px-8 py-3 rounded-full shadow-lg hover:bg-cyan-300 transition"
+                    >Shop now</a
+                >
+            </div>
+        </section>
     </body>
 </html>
