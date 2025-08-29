@@ -8,7 +8,7 @@
         <title>Ecommerce</title>
     </head>
 
-    <body class="bg-gradient-to-b">
+    <body class="bg-gradient-to-b from-black via-gray-900 to-black text-gray-100 font-sans">
         <!-- Navbar -->
         <header class="glass sticky top-0 z-50">
             <div
@@ -27,7 +27,7 @@
                         <!-- cart.svg -->
                         <!-- BUG: using the public/assets/images/cart.svg does not work, for some reason -->
                         <svg
-                            class="w-6 h-6 text-gray-300 hover:text-main1 transition"
+                            class="w-6 h-6 text-gray-300 hover:text-main1"
                             fill="none"
                             stroke="currentColor"
                             viewBox="0 0 24 24"
@@ -67,10 +67,134 @@
 
                 <a
                     href="products.html"
-                    class="mt-8 inline-block bg-main1 text-black font-bold px-8 py-3 rounded-full shadow-lg hover:bg-cyan-300 transition"
+                    class="mt-8 inline-block bg-main1 text-black font-bold px-8 py-3 rounded-full shadow-lg hover:bg-cyan-300"
                     >Shop now</a
                 >
             </div>
         </section>
+
+        <!-- Categories -->
+        <section class="py-20 container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-main1 mb-12">
+                Categories
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <a
+                    href="products.html"
+                    class="glass p-8 rounded-xl text-center hover:border-main1"
+                >
+                    <img
+                        src="https://img.icons8.com/ios-filled/100/00f5ff/laptop.png"
+                        class="mx-auto mb-6"
+                        alt="Laption img"
+                    />
+                    <h3 class="text-xl font-semibold">Laptops</h3>
+                </a>
+
+                <a
+                    href="products.html"
+                    class="glass p-8 rounded-xl text-center hover:border-cyan-400"
+                >
+                    <img
+                        src="https://img.icons8.com/ios-filled/100/00f5ff/smartphone.png"
+                        class="mx-auto mb-6"
+                        alt="Smartphone img"
+                    />
+                    <h3 class="text-xl font-semibold">Smartphones</h3>
+                </a>
+
+                <a
+                    href="products.html"
+                    class="glass p-8 rounded-xl text-center hover:border-cyan-400"
+                >
+                    <img
+                        src="https://img.icons8.com/ios-filled/100/00f5ff/headphones.png"
+                        class="mx-auto mb-6"
+                        alt="Accessory img"
+                    />
+                    <h3 class="text-xl font-semibold">Accessories</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="py-20 bg-black/50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-main1 mb-12">
+                    Featured tech
+                </h2>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8"
+                >
+                    <!-- Product card -->
+                    <div
+                        class="glass rounded-xl overflow-hidden shadow hover:shadow-main1/50 flex flex-col justify-between"
+                    >
+                        <img
+                            src="https://placehold.co/400x300"
+                            alt="Laptop img"
+                            class="w-full h-48 object-cover"
+                        />
+                        <div class="p-5 grid grid-cols-1">
+                            <h3 class="font-semibold text-lg">SoftBook Pro</h3>
+                            <p class="text-main1 font-bold mt-2">$1500,00</p>
+                            <a
+                                href="product.html"
+                                class="mt-4 inline-block bg-main1 text-black px-4 py-2 rounded-lg font-bold hove:bg-cyan-300 justify-self-center"
+                            >
+                                View
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="glass rounded-xl overflow-hidden shadow hover:shadow-main1/50 flex flex-col justify-between"
+                    >
+                        <img
+                            src="https://placehold.co/400x300"
+                            alt="Smartphone img"
+                            class="w-full h-48 object-cover"
+                        />
+                        <div class="p-5 grid grid-cols-1">
+                            <h3 class="font-semibold text-lg">SoftPhone Pro</h3>
+                            <p class="text-main1 font-bold mt-2">$999,00</p>
+                            <a
+                                href="product.html"
+                                class="mt-4 inline-block bg-main1 text-black px-4 py-2 rounded-lg font-bold hove:bg-cyan-300 mx-auto justify-self-center"
+                            >
+                                View
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="glass rounded-xl overflow-hidden shadow hover:shadow-main1/50 flex flex-col justify-between"
+                    >
+                        <img
+                            src="https://placehold.co/400x300"
+                            alt="Tablet img"
+                            class="w-full h-48 object-cover"
+                        />
+                        <div class="p-5 grid grid-cols-1">
+                            <h3 class="font-semibold text-lg">SoftPad Pro</h3>
+                            <p class="text-main1 font-bold mt-2">$799,00</p>
+                            <a
+                                href="product.html"
+                                class="mt-4 inline-block bg-main1 text-black px-4 py-2 rounded-lg font-bold hove:bg-cyan-300 justify-self-center"
+                            >
+                                View
+                            </a>
+                        </div>
+                    </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="glass mt-16">
+            <div class="container mx-auto text-center py-8">
+                <p class="text-main1">
+                    &copy; 2025 SofTech. All rights reserved.
+                </p>
+            </div>
+        </footer>
     </body>
 </html>
