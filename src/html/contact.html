@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="../styles/output.css" />
+        <title>SofTech - contacts</title>
+    </head>
+    <body
+        class="bg-gradient-to-b from-black via-gray-900 to-black text-gray-100 font-sans"
+    >
+        <!-- Navbar -->
+        <header class="glass sticky top-0 z-50">
+            <div
+                class="container mx-auto flex justify-between items-center px-6 py-4"
+            >
+                <a href="index.html" class="text-2xl font-extrabold text-main1"
+                    >SofTech</a
+                >
+                <nav class="space-x-6 hidden md:flex">
+                    <a href="index.html" class="hover:text-main1">Home</a>
+                    <a href="products.html" class="hover:text-main1"
+                        >Products</a
+                    >
+                    <a href="contact.html" class="hover:text-main1">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Contact Form -->
+        <section class="container mx-auto px-6 py-20">
+            <h1 class="text-4xl font-bold text-main1 mb-8">Contact Us</h1>
+
+            <form class="glass p-8 rounded-lg max-w-2xl mx-auto">
+                <label class="block mb-4">
+                    <span class="text-gray-300">Name</span>
+                    <input
+                        type="text"
+                        class="w-full glass mt-2 px-4 py-2 rounded"
+                        placeholder="Your Name"
+                        required
+                    />
+                </label>
+
+                <label class="block mb-4">
+                    <span class="text-gray-300">Email</span>
+                    <input
+                        type="email"
+                        class="w-full glass mt-2 px-4 py-2 rounded"
+                        placeholder="you@example.com"
+                        required
+                    />
+                </label>
+
+                <label class="block mb-6">
+                    <span class="text-gray-300">Message</span>
+                    <textarea
+                        class="w-full glass mt-2 px-4 py-2 rounded h-32"
+                        placeholder="Your message..."
+                        required
+                    ></textarea>
+                </label>
+
+                <button
+                    class="bg-main1 text-black px-6 py-3 rounded-lg font-bold hover:bg-cyan-300 transition w-full"
+                >
+                    Send Message
+                </button>
+            </form>
+        </section>
+
+        <footer class="glass mt-16">
+            <div class="container mx-auto text-center py-8">
+                <p class="text-gray-400">
+                    &copy; 2025 SofTech. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>
